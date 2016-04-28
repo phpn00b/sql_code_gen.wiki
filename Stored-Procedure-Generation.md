@@ -1,5 +1,6 @@
 This is an overview how how the stored procedure generation works. Take the table below when you run the generate_crud_procedures_for_tables query on a database that has the table defined in it it will generate you stored procedures that fully match the data types and names of all the columns
-    `    create table dbo.Note
+    `    
+create table dbo.Note
 
 (
 
